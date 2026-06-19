@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MeowCare | Home</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+
+<div class="top-bar">
+    <div class="container nav-wrapper">
+        <div class="logo">
+            <a href="index.html">🐾 MeowCare</a>
+        </div>
+        <div class="nav-links">
+
+    <a href="{{ url_for('home') }}">Home</a>
+    <a href="{{ url_for('services') }}">Playtime & Services</a>
+    <a href="{{ url_for('booking') }}">Book a Sitter</a>
+    <a href="{{ url_for('dashboard') }}">My Dashboard</a>
+</div>
+    </div>
+</div>
+
+<section class="hero">
+    <div class="container hero-grid">
+        <div class="hero-text">
+            <h1>For Your Pet's Natural<br>Life & Care</h1>
+            <p>Welcome to MeowCare. We offer premium, curated, and modern day-styling and companion experiences built specifically for your beloved friends.</p>
+           <a href="{{ url_for('dashboard') }}" class="btn-primary">Open My Dashboard</a>
+        </div>
+        <div class="hero-image-pane">
+            <img src="static/images/hero-cat.png" alt="Happy Cat" class="hero-img">
+        </div>
+    </div>
+</section>
+
+<!-- ================= NEW PET CARE GUIDES SECTION ================= -->
+<section class="section section-alt">
+    <div class="container">
+        
+        <h2 class="section-title">Our Pet Care Guides</h2>
+        <p class="section-sub">Understanding your pet's needs and how we ensure their peace of mind.</p>
+
+        <div class="cards-grid">
+            
+            <!-- CATS -->
+            <div class="card pet-guide-card">
+                <div class="pet-emoji">🐱</div>
+                <h3>Feline Friends (Cats)</h3>
+                
+                <h4 class="status-wrong">What Can Go Wrong:</h4>
+                <p>
+                    Cats are masters at hiding distress. Separation anxiety can lead to litter box misses, destructive scratching, or severe depression when left alone. Changes in routine can also trigger painful stress-related urinary issues.
+                </p>
+                
+                <h4 class="status-help">How MeowCare Helps:</h4>
+                <p>
+                    Our specialized sitters understand subtle feline body language. We maintain their exact feeding schedules, keep litter boxes pristine to reduce stress, and provide quiet, one-on-one lap time or laser play depending on their unique personality.
+                </p>
+            </div>
+
+            <!-- DOGS -->
+            <div class="card pet-guide-card">
+                <div class="pet-emoji">🐶</div>
+                <h3>Canine Companions (Dogs)</h3>
+                
+                <h4 class="status-wrong">What Can Go Wrong:</h4>
+                <p>
+                    Boredom and pent-up energy quickly turn into chewed furniture, endless barking, or escaped yard attempts. Missing a regular bathroom break can also lead to painful UTIs or upsetting accidents in your clean home.
+                </p>
+                
+                <h4 class="status-help">How MeowCare Helps:</h4>
+                <p>
+                    Don't let the name fool you—we love pups too! We offer structured dog-walking, vigorous playtime, and mental stimulation games to burn off anxiety. Your dog gets the exercise they crave and a reliable relief break so your floors stay clean.
+                </p>
+            </div>
+
+            <!-- SMALL ANIMALS -->
+            <div class="card pet-guide-card">
+                <div class="pet-emoji">🐹</div>
+                <h3>Small Pets (Rabbits & Hami)</h3>
+                
+                <h4 class="status-wrong">What Can Go Wrong:</h4>
+                <p>
+                    Small mammals have incredibly fast metabolisms. If a rabbit or small pet stops eating for even half a day due to stress or lack of fresh hay, they can enter a life-threatening digestive shutdown called GI Stasis.
+                </p>
+                
+                <h4 class="status-help">How MeowCare Helps:</h4>
+                <p>
+                    Our trained caregivers check exact food and water intake measurements during every visit. We ensure a constant supply of fresh timothy hay, clean the enclosures to protect delicate respiratory systems, and spot early warning health signs instantly.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- =============================================================== -->
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <div class="footer-copyright">
+            ©2026 - Proudly built with Pet Love
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

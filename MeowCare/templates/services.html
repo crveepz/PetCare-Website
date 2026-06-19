@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MeowCare | Services</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="top-bar">
+    <div class="container nav-wrapper">
+        <div class="logo">
+            <a href="/">🐾 MeowCare</a>
+        </div>
+       <div class="nav-links">
+
+    <a href="{{ url_for('home') }}">Home</a>
+    <a href="{{ url_for('services') }}">Playtime & Services</a>
+    <a href="{{ url_for('booking') }}">Book a Sitter</a>
+    <a href="{{ url_for('dashboard') }}">My Dashboard</a>
+</div>
+    </div>
+</div>
+
+<section class="section">
+    <div class="container">
+        <div class="section-title">Premium Care & Playtime</div>
+        <div class="section-sub">Discover our reliable boutique options customized perfectly to natural animal traits.</div>
+        
+        <div class="cards-grid">
+            <div class="card">
+                <img src="{{ url_for('static', filename='images/play.png') }}" alt="Playtime" class="card-img">
+                <div class="card-content">
+                    <h3>Whisker Wonderland</h3>
+                    <p>Stress-free styling care, sensory puzzle tracking layouts, and gentle grooming catering to your pet's needs.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="{{ url_for('static', filename='images/walking.png') }}" alt="Walking" class="card-img">
+                <div class="card-content">
+                    <h3>Snuggle & Smile!</h3>
+                    <p>Balanced outdoor recreational exercises, habit training steps, and comforting social interaction sessions.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="{{ url_for('static', filename='images/boarding.png') }}" alt="Boarding" class="card-img">
+                <div class="card-content">
+                    <h3>Luxury Cozy Boarding</h3>
+                    <p>Private insulated peaceful spaces built entirely isolated from noise elements to shield your friend's triggers.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <div class="footer-copyright">
+            ©2026 - Proudly built with Pet Love
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
